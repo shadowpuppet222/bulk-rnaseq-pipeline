@@ -1,0 +1,32 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Large data files
+results/*.rds
+results/*.csv
+*.fastq.gz
+*.fastq
+*.bam
+*.sam
+*.gtf
+*.gtf.gz
+*.fa
+*.fa.gz
+*.fasta
+
+# Figures
+figures/*.pdf
+figures/*.png
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Conda
+envs_backup/
+
+# Logs
+*.log
